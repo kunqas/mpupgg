@@ -1,0 +1,22 @@
+#+TITLE: mpupgg - Missing Package Updates / Packages for GNU Guix
+#+AUTHOR: kunqa
+
+* What is this? And how to use it?
+Just add this repository to your guix-channels and get access to unworthy packages/versions of programs that are not yet in the main repository.
+
+=~/.config/guix/channels.scm=:
+
+#+begin_src scheme
+  (cons (channel
+         (name 'mpupgg)
+         (url "https://codeberg.org/kunqa/mpupgg.git")
+         (branch "main"))
+       %default-channels)
+
+#+end_sr
+
+List of packages not (yet) in GNU Guix:
+
+| Name    | Version | Status      |
+| Wayland | 1.26.0  | update      |
+| Grt     | 0.1.2   | new package |

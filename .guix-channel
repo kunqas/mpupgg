@@ -1,0 +1,8 @@
+(channel
+  (version 0)
+  (directory "guix")
+  (dependencies
+   (channel
+    (name grt)
+    (url "https://codeberg.org/kunqa/grt.git")
+    (branch "main"))))
