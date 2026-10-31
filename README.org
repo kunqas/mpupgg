@@ -12,8 +12,8 @@ Just add this repository to your guix-channels and get access to unworthy packag
          (url "https://codeberg.org/kunqa/mpupgg.git")
          (branch "main"))
        %default-channels)
+#+end_src
 
-#+end_sr
 
 List of packages not (yet) in GNU Guix:
 
