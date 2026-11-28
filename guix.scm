@@ -29,6 +29,8 @@
     (unless (member dir %load-compiled-path)
       (set! %load-compiled-path (cons dir %load-compiled-path)))))
 
-(use-modules (mpupgg packages wayland))
+(use-modules (mpupgg packages wayland)
+             (mpupgg packages nyxt))
 
-(list wayland-1.26)
+(list wayland-1.26
+      nyxt)
