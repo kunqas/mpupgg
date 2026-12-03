@@ -19,7 +19,9 @@ List of packages not (yet) in GNU Guix:
 
 | Name    | Version | Status      |
 | Wayland | 1.26.0  | update      |
-| Grt     | 0.1.2   | new package |
+| Grt     | 0.1.3   | new package |
+| Nyxt    | 5.1.0   | new package |
+
 
 * License
 Distributed under the terms of the [[https://www.gnu.org/licenses/gpl-3.0.html][GNU General Public License v3.0]].
